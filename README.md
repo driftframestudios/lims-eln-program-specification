@@ -172,17 +172,9 @@ wire meaning and canonical digests. Each consuming service owns its behavior,
 persistence, authentication, and evidence. The [contract reference](CONTRACT-REFERENCE.md)
 explains the Golden Specimen result and administrative context.
 
-### Shared Golden Specimen result
-
-[Read the contract reference](CONTRACT-REFERENCE.md#shared-golden-specimen-result).
-
-### External benchmark and administrative context
-
-[Read the contract reference](CONTRACT-REFERENCE.md#external-benchmark-and-administrative-context).
-
-### Install the shared contract package
-
-[Read the contract reference](CONTRACT-REFERENCE.md#install-the-shared-contract-package).
+- <a id="shared-golden-specimen-result"></a>[Shared Golden Specimen result](CONTRACT-REFERENCE.md#shared-golden-specimen-result)
+- <a id="external-benchmark-and-administrative-context"></a>[External benchmark and administrative context](CONTRACT-REFERENCE.md#external-benchmark-and-administrative-context)
+- <a id="install-the-shared-contract-package"></a>[Install the shared contract package](CONTRACT-REFERENCE.md#install-the-shared-contract-package)
 
 ## Bounded callers
 
