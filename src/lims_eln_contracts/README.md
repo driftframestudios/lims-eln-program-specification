@@ -19,9 +19,9 @@ It is the package 0.5.0 entry for administrative-context experiments.
 The [administrative example](../../docs/README.md#try-the-administrative-contract-kit)
 loads typed resources from the current checkout in an isolated Python
 environment. The [current package coordinate](../../release/contract-package-coordinate.json)
-identifies the reviewed source. The 0.4.0 installation below preserves
-Enterprise's accepted consumer handoff; later package adoption belongs to that
-consumer's review route.
+identifies the reviewed source. Enterprise's current `contracts` profile pins
+[Program 0.6.1](https://github.com/driftframestudios/lims-eln-enterprise-implementation/blob/develop/release/external-contract-coordinates.json).
+The 0.4.0 installation below preserves an earlier reviewed handoff.
 
 ## What the package carries
 
@@ -30,14 +30,14 @@ consumer's review route.
 - evidence-mode and assurance-stage vocabulary;
 - comparative observation envelopes;
 - the executable Golden Specimen scenario;
-- implementation- and simulation-shaped example observations; and
+- implementation- and simulation-shaped example observations;
 - generated JSON Schema projections for non-Python consumers; and
 - the optional database lifecycle admission API with two exact authored schemas.
 
 The package distribution is `lims-eln-program-specification`; its import name is
 `lims_eln_contracts`. The machine coordinate declares the current package version;
 the shared contract version exposed by the package is `1.0.0`.
-The reviewed `0.4.0` installed source below preserves Enterprise's accepted
+The reviewed `0.4.0` installed source below preserves an earlier Enterprise
 consumer handoff. Each receiver selects and verifies its own accepted coordinate.
 This source-local adoption guide is outside the built distribution and the
 package source digest; the machine coordinate names that narrow exclusion so
@@ -59,7 +59,9 @@ These checks establish typed resource loading, semantic invariants, and equality
 between generated schemas and committed projections. They do not establish a
 consumer's configured runtime behavior or production acceptance.
 
-## Adopt the reviewed package source
+<a id="adopt-the-reviewed-package-source"></a>
+
+## Review the earlier 0.4.0 package handoff
 
 [The accepted `0.4.0` binding](https://github.com/driftframestudios/lims-eln-program-specification/blob/a307f422596e5098ac5efca29968212b5e24da0b/release/contract-package-coordinate.json)
 owns the reviewed commit, scoped digest, transport, authentication posture,
@@ -100,7 +102,9 @@ python3 -m pip install -e ../lims-eln-program-specification
 The editable route is convenient for development. Release conformance uses a
 reviewed immutable commit and the scoped package digest.
 
-## Verify a receiving installation
+<a id="verify-a-receiving-installation"></a>
+
+## Verify the earlier 0.4.0 installation
 
 A receiving repository checks the installed distribution's PEP 610
 `direct_url.json` and confirms:
