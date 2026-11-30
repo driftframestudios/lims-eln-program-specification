@@ -180,6 +180,10 @@ explains the Golden Specimen result and administrative context.
 
 [Read the contract reference](CONTRACT-REFERENCE.md#external-benchmark-and-administrative-context).
 
+#### Artifact classes and dataset metadata
+
+[Find documentation guidance by artifact class](CONTRACT-REFERENCE.md#artifact-classes-and-dataset-metadata).
+
 ### Install the shared contract package
 
 [Read the contract reference](CONTRACT-REFERENCE.md#install-the-shared-contract-package).
