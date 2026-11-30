@@ -27,28 +27,6 @@ have their own [implementation owners](docs/README.md#build-an-insurance-questio
 Choose a result first; the release coordinates and detailed proof routes below
 support the next level of inspection.
 
-## Current state
-
-The signed annotated tag `spec-v0.3.1` exists and resolves to the reviewed
-release subject. Current `main` also carries later release-line diagnostics and
-Pages repairs. The living release carriers intentionally remain in
-`candidate_pending_promotion`: the four-sibling hosted proof and the post-tag
-release observation have not yet settled. In this repository, a present tag and
-a completed release observation are distinct facts.
-
-[`release/repository-role.json`](release/repository-role.json) and
-[`STATUS.yaml`](STATUS.yaml) provide the compact living state.
-[`receipts/promotion-observation-spec-v0.3.1.json`](receipts/promotion-observation-spec-v0.3.1.json)
-names the open post-tag observation. [`coordination-horizon.json`](coordination-horizon.json)
-records current work, and [`first-receipt.json`](first-receipt.json) supplies the
-smallest machine-readable re-entry route.
-
-The 0.3.1 constellation consumes accepted Governance 2.1.0, Implementation
-0.3.2, Simulation 2028 selected-future, and Comparison 0.3.1 release subjects.
-[`constellation.lock.json`](constellation.lock.json) binds their tag objects,
-commits, Git trees, reproducible archives, and decision-changing semantic
-relations. Governance 2.1.0 remains the current schema authority.
-
 ## Choose your route
 
 | Reader job | Begin here | Continue with |
@@ -80,6 +58,28 @@ contracts, and collaboration surfaces for this checkout. It does not establish
 the four-sibling hosted proof, a configured implementation environment, public
 delivery, or accountable acceptance. The complete local suite and detached
 sibling route are in [Validation](#validation).
+
+## Current state
+
+The signed annotated tag `spec-v0.3.1` exists and resolves to the reviewed
+release subject. Current `main` also carries later release-line diagnostics and
+Pages repairs. The living release carriers intentionally remain in
+`candidate_pending_promotion`: the four-sibling hosted proof and the post-tag
+release observation have not yet settled. In this repository, a present tag and
+a completed release observation are distinct facts.
+
+[`release/repository-role.json`](release/repository-role.json) and
+[`STATUS.yaml`](STATUS.yaml) provide the compact living state.
+[`receipts/promotion-observation-spec-v0.3.1.json`](receipts/promotion-observation-spec-v0.3.1.json)
+names the open post-tag observation. [`coordination-horizon.json`](coordination-horizon.json)
+records current work, and [`first-receipt.json`](first-receipt.json) supplies the
+smallest machine-readable re-entry route.
+
+The 0.3.1 constellation consumes accepted Governance 2.1.0, Implementation
+0.3.2, Simulation 2028 selected-future, and Comparison 0.3.1 release subjects.
+[`constellation.lock.json`](constellation.lock.json) binds their tag objects,
+commits, Git trees, reproducible archives, and decision-changing semantic
+relations. Governance 2.1.0 remains the current schema authority.
 
 ## Evidence and authority boundary
 
