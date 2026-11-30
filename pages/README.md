@@ -10,22 +10,6 @@ projection. Use the root [`README`](../README.md) for Program intent and the
 [`schema index`](../schemas/README.md) for contract retrieval. Generated Pages
 remain a delivery view of those sources.
 
-## Source and state
-
-| Input | Contribution to the projection |
-| --- | --- |
-| [`program-content.json`](program-content.json) | Visitor-facing route names, explanations, public links, and verification copy |
-| [`release/repository-role.json`](../release/repository-role.json) | Repository role, living release state, contract bindings, and promotion controls |
-| [`STATUS.yaml`](../STATUS.yaml) | Compact release and evidence status |
-| [`constellation.json`](../constellation.json) | Five repository roles and source locations |
-| [`.agents/skills/`](../.agents/skills/) | Source for the selected public-ready skill catalog |
-| Exact clean Git `HEAD` | Source revision recorded in the projection manifest |
-
-The signed `spec-v0.3.1` tag exists. The current source projection continues to
-describe the living `candidate_pending_promotion` carriers until the hosted
-sibling proof and post-tag observation settle. This keeps the tag observation,
-living release state, and published source revision legible as distinct facts.
-
 ## Build and verify
 
 The standard-library builder creates a local candidate outside the worktree:
@@ -67,6 +51,23 @@ Publication compares the reviewed source revision and generated manifest before
 replacing the builder-owned branch. The source commit, projection commit, Pages
 configuration, DNS, HTTPS response, and later release observation remain
 separate coordinates with their own recovery paths.
+
+## Source and state
+
+| Input | Contribution to the projection |
+| --- | --- |
+| [`program-content.json`](program-content.json) | Visitor-facing route names, explanations, public links, and verification copy |
+| [`release/repository-role.json`](../release/repository-role.json) | Repository role, living release state, contract bindings, and promotion controls |
+| [`STATUS.yaml`](../STATUS.yaml) | Compact release and evidence status |
+| [`constellation.json`](../constellation.json) | Five repository roles and source locations |
+| [`.agents/skills/`](../.agents/skills/) | Source for the selected public-ready skill catalog |
+| Exact clean Git `HEAD` | Source revision recorded in the projection manifest |
+
+The signed `spec-v0.3.1` tag exists. The current source projection continues to
+describe the living `candidate_pending_promotion` carriers until the hosted
+sibling proof and post-tag observation settle. This keeps the tag observation,
+living release state, and published source revision legible as distinct facts.
+
 
 ## Skill projection
 
