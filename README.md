@@ -364,67 +364,10 @@ can advance without weakening the candidate boundary.
 
 ## Program Pages candidate
 
-[`pages/program-content.json`](pages/program-content.json) is the source-owned
-visitor orientation for the five-repository constellation. The builder combines
-that content with the current repository role, release status, constellation,
-and exact Git `HEAD`. The resulting static pages describe the 0.3.1 candidate
-posture, route readers to each authority, provide local commands, and link every
-program source reference through the full producing commit SHA.
-
-A clean checkout can create and validate one local projection outside the
-worktree:
-
-```sh
-uv run --isolated --no-project --python 3.12 --managed-python \
-  -- python scripts/build_pages.py --output ../program-pages-build
-uv run --isolated --no-project --python 3.12 --managed-python \
-  -- python scripts/validate_projection.py ../program-pages-build
-```
-
-The aggregate creates two isolated builds, compares every projected byte,
-validates their manifests and relative links, and scans generated text for
-credential-shaped values:
-
-```sh
-uv run --isolated --no-project --python 3.12 --managed-python \
-  -- python scripts/verify_pages.py
-```
-
-The default build remains portable and carries no domain claim. A publication
-receiver can provide both `--canonical-origin https://docs.example.org` and
-`--cname docs.example.org` to create matching HTML canonical links and `CNAME`.
-Branch creation, Pages activation, and domain configuration remain separate
-publication actions.
-
-The generated catalog currently selects repository skills whose `SKILL.md`
-front matter declares `metadata.source_band: public_ready`. Publication,
-version, adaptation, and upstream identities share that standard
-`metadata` mapping so standard skill tools and the Program projection read the
-same source. Public-possible guidance is also suitable for public use and
-refinement; it can join a later catalog when that serves the visitor route. The
-current selection keeps the repository-local source-authority map,
-constellation-coherence reconciliation, and uv-backed Python execution guide in
-the catalog.
-The declared band domain is `public_ready` and `public_possible`. A skill with
-no band remains outside the projection; a present band uses one of those exact
-values so a spelling variation cannot silently change publication standing. An
-empty selected set produces no catalog.
-
-The [Agent Skills specification](https://agentskills.io/specification) also
-defines optional top-level fields. This repository currently uses the smaller
-`name`, `description`, and `metadata` profile. A new optional field joins that
-profile when a repository contract defines how Program collaborators and the
-public projection should interpret it.
-
-The released projection manifest contract is `1.0.0`. It records the projection
-owner, complete file scope, verified source revision and standing, optional
-canonical origin, authoritative program-content digest, public-skill inventory,
-and byte length plus SHA-256 for every projected file. Unit tests use an explicit
-`fixture` standing; ordinary builds accept only a clean exact `HEAD`.
-
-Release changes and consumer migration notes are recorded in
-[`CHANGELOG.md`](CHANGELOG.md) and
-[`docs/migrations/0.3.1-to-contract-package-0.4.0.md`](docs/migrations/0.3.1-to-contract-package-0.4.0.md).
+The [Pages guide](pages/README.md) explains source ownership, clean-build
+requirements, deterministic verification, skill selection, and publication
+boundaries. [Release changes](CHANGELOG.md) and [package migration guidance](docs/migrations/0.3.1-to-contract-package-0.4.0.md)
+record the corresponding change history.
 
 ## Repository map
 
