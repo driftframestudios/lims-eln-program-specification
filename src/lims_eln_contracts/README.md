@@ -32,7 +32,7 @@ The 0.4.0 installation below preserves an earlier reviewed handoff.
 - the executable Golden Specimen scenario;
 - implementation- and simulation-shaped example observations;
 - generated JSON Schema projections for non-Python consumers; and
-- the optional database lifecycle admission API with two exact authored schemas.
+- the optional database lifecycle admission API with exact authored schemas.
 
 The package distribution is `lims-eln-program-specification`; its import name is
 `lims_eln_contracts`. The machine coordinate declares the current package version;
@@ -115,7 +115,7 @@ A receiving repository checks the installed distribution's PEP 610
 - the scoped package-source digest matches the reviewed binding;
 - the operation catalog and Golden Specimen scenario load;
 - both shaped example observations load;
-- the canonical administrative bundle and its three examples load; and
+- the canonical administrative bundle and its examples load; and
 - every schema named by `SCHEMA_RESOURCE_NAMES` loads as a JSON object.
 
 The reviewed coordinate may move to a later commit at the same package version
@@ -145,7 +145,7 @@ version is `1.0.0`, and its comparison rule is `exact-version`. A comparator
 verifies identity, version, and rule before comparing canonical projection
 bytes.
 
-The two shipped example observations retain distinct evidence modes and local
+The shipped example observations retain distinct evidence modes and local
 provenance while sharing one decision-relevant projection. Their shared
 projection digest is
 `sha256:cead042eaf3ca8f72b9c30c41d9acb0bd9255027448f3b28e3451305bed1aef1`.
@@ -181,7 +181,7 @@ release schemas and the complete generated package inventory.
 
 [The family reference](../../docs/EXTERNAL_ADMINISTRATIVE_CONTRACTS.md) owns
 source-neutral adapter, classification, policy, population, review, and
-provenance meaning. Its canonical bundle produces three byte-checked examples.
+provenance meaning. Its canonical bundle produces byte-checked examples.
 Run `python scripts/generate_administrative_examples.py --check` in the prepared
 environment after a related source change.
 

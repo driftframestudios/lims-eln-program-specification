@@ -21,7 +21,7 @@ uv run --isolated --no-project --python 3.12 --managed-python \
   -- python scripts/validate_projection.py ../program-pages-build
 ```
 
-The aggregate creates two isolated builds, compares their complete byte
+The aggregate rebuilds in isolation, compares the complete byte
 inventories, validates each projection, and applies the repository secret-shape
 scanner to the generated text:
 
@@ -59,7 +59,7 @@ separate coordinates with their own recovery paths.
 | [`program-content.json`](program-content.json) | Visitor-facing route names, explanations, public links, and verification copy |
 | [`release/repository-role.json`](../release/repository-role.json) | Repository role, living release state, contract bindings, and promotion controls |
 | [`STATUS.yaml`](../STATUS.yaml) | Compact release and evidence status |
-| [`constellation.json`](../constellation.json) | Five repository roles and source locations |
+| [`constellation.json`](../constellation.json) | Repository roles and source locations |
 | [`.agents/skills/`](../.agents/skills/) | Source for the selected public-ready skill catalog |
 | Exact clean Git `HEAD` | Source revision recorded in the projection manifest |
 
