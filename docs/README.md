@@ -99,7 +99,7 @@ paired study across the constellation follows these implementation owners:
 
 | Facet | Available starting point | Next implementation owner |
 | --- | --- | --- |
-| Shared records and validation | Program models, two schema roots, three examples, and bounded admission | [Administrative family reference](EXTERNAL_ADMINISTRATIVE_CONTRACTS.md) |
+| Shared records and validation | Program models, schema roots, examples, and bounded admission | [Administrative family reference](EXTERNAL_ADMINISTRATIVE_CONTRACTS.md) |
 | Connected adapter stages | An adapter design contract and Enterprise's accepted package/resource handoff | [Enterprise #36](https://github.com/driftframestudios/lims-eln-enterprise-implementation/issues/36) |
 | Insurance classification and assignment | Explicit classification, uncertainty, policy, and review records | [Enterprise #37](https://github.com/driftframestudios/lims-eln-enterprise-implementation/issues/37) |
 | Replayable administrative scenarios | Program's authored contract examples | [Simulation #38](https://github.com/driftframestudios/lims-eln-simulated-final-state/issues/38) |
