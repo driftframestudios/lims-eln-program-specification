@@ -11,7 +11,7 @@ chronology and contribution credit.
 
 ## Start with a useful result
 
-Use the constellation to explore a laboratory workflow, compare two models, or
+Use the constellation to explore a laboratory workflow, compare laboratory models, or
 carry an evidence-backed result into review. Begin with the part that answers
 the current question:
 
@@ -42,7 +42,8 @@ support the next level of inspection.
 | Review a claim based on a field count | [Try one comparison passage](docs/AUTHOR_FEEDBACK.md#try-one-comparison-passage) | [Qualify the authoring tools](docs/AUTHOR_FEEDBACK.md#reproduce-or-diagnose-the-feedback) |
 | Contribute a reviewed change | [`AGENTS.md`](AGENTS.md) | [`CONTRIBUTING.md`](CONTRIBUTING.md), [`BRANCHING.md`](BRANCHING.md), and [Validation](#validation) |
 
-## Ten-minute proof
+<a id="ten-minute-proof"></a>
+## Run the local proof
 
 With `uv` available, run the repository-owned aggregate in an isolated Python
 3.12 environment:

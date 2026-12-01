@@ -8,7 +8,7 @@ more than one part of the constellation.
 
 | Starting question | First useful result | Entry route |
 | --- | --- | --- |
-| How do the two laboratory models differ? | A readable comparison with matching JSON | [Golden Specimen report](https://cometspectrum.io/reports/golden-specimen/comparison.html) and [comparison source](https://github.com/driftframestudios/lims-eln-comparative-evidence) |
+| How do the laboratory models differ? | A readable comparison with matching JSON | [Golden Specimen report](https://cometspectrum.io/reports/golden-specimen/comparison.html) and [comparison source](https://github.com/driftframestudios/lims-eln-comparative-evidence) |
 | What would a selected future workflow produce? | A repeatable scenario result and observation artifacts | [Simulation: run a scenario](https://github.com/driftframestudios/lims-eln-simulated-final-state#run-it) |
 | How does the application behave during use? | An interactive workbench with visible laboratory state | [Enterprise workbench guide](https://github.com/driftframestudios/lims-eln-enterprise-implementation/blob/develop/docs/README.md) |
 | How can insurance and administrative context be represented? | Typed records and a controlled comparison example | [Try the administrative contract kit](#try-the-administrative-contract-kit) |
