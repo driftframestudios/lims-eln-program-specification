@@ -149,6 +149,8 @@ multi-observation calibration or benchmark corpus becomes an independently
 published input through
 [Comparative #41](https://github.com/driftframestudios/lims-eln-comparative-evidence/issues/41).
 
+#### Typed admission
+
 Pydantic strengthens these external boundaries through strict types, declared
 fields, finite numbers, and immutable model instances. The JSON parser also
 rejects duplicate keys and non-finite numeric tokens; callers can proceed by
