@@ -56,7 +56,6 @@ adapter = load_administrative_adapter_contract_example()
 comparison = load_administrative_counterfactual_example()
 
 print("Contract family:", family.contract_set_version)
-print("Public record types:", len(family.public_objects))
 print("Adapter standing:", adapter.execution_standing)
 print("Example difference:", comparison.divergence_class)
 PY
@@ -66,14 +65,13 @@ The bundled example prints:
 
 ```text
 Contract family: 1.0.0
-Public record types: 9
 Adapter standing: design_only
 Example difference: administrative_only
 ```
 
-This exercise loads and validates three packaged resources as typed Python
+This exercise loads and validates packaged resources as typed Python
 objects. It establishes a usable representation and validation route. The
-adapter example describes six stages; `design_only` identifies the example's
+adapter example describes its stages; `design_only` identifies the example's
 execution standing. The counterfactual records an administrative difference
 while its scientific-input and result digests stay fixed. Those values are
 authored fixtures for examining the contract.
