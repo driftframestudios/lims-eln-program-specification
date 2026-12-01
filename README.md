@@ -1,7 +1,7 @@
 # LIMS/ELN Program Specification
 
 This repository defines the shared requirements and acceptance route for a
-five-repository LIMS/ELN program. Start here to understand what the suite is
+LIMS/ELN program. Start here to understand what the suite is
 meant to prove, find which repository owns a behavior, and compare the active
 implementation with the simulated final state against the same contract.
 
@@ -55,7 +55,7 @@ uv run --isolated --no-project --python 3.12 --managed-python \
 The result establishes internal contract coherence, release-carrier lifecycle,
 skill inventory and lineage, schema and receipt bindings, Program database
 contracts, and collaboration surfaces for this checkout. It does not establish
-the four-sibling hosted proof, a configured implementation environment, public
+the sibling hosted proof, a configured implementation environment, public
 delivery, or accountable acceptance. The complete local suite and detached
 sibling route are in [Validation](#validation).
 
@@ -64,7 +64,7 @@ sibling route are in [Validation](#validation).
 The signed annotated tag `spec-v0.3.1` exists and resolves to the reviewed
 release subject. Current `main` also carries later release-line diagnostics and
 Pages repairs. The living release carriers intentionally remain in
-`candidate_pending_promotion`: the four-sibling hosted proof and the post-tag
+`candidate_pending_promotion`: the sibling hosted proof and the post-tag
 release observation have not yet settled. In this repository, a present tag and
 a completed release observation are distinct facts.
 
@@ -151,7 +151,7 @@ signed Governance 2.1.0 validator.
 
 ## Practitioner Probes
 
-[`probes/catalog.json`](probes/catalog.json) contains ten LIMS/ELN Practitioner
+[`probes/catalog.json`](probes/catalog.json) contains LIMS/ELN Practitioner
 Probes. Each probe progresses through:
 
 1. observable surface;
@@ -205,16 +205,16 @@ keeping the reviewed payload and execution grant joined at the service boundary.
 ## Database modernization contracts
 
 [`database/primitive-findings.json`](database/primitive-findings.json) records
-32 critical or high cross-repository findings with stable identities,
+critical or high cross-repository findings with stable identities,
 source locations, material effects, affirmative target states, and correction
 bindings. [`plans/database-modernization-plans.json`](plans/database-modernization-plans.json)
-compares five routes against one declared probability event and synthesizes a
-seven-stage chain with a recalibration interstitial after every stage. The
+compares routes against a declared probability event and synthesizes a
+chain with a recalibration interstitial after every stage. The
 reference and implementation probability tables are bounded local derivatives;
 the canonical program estimates remain the cross-route comparison surface.
 
 [`database/constellation-finding-index.json`](database/constellation-finding-index.json)
-binds all 115 intentionally overlapping program, reference, and implementation
+binds the overlapping program, reference, and implementation
 finding records to immutable source commits, raw ledger digests, record identities,
 counts, and each exact probability event's relationship to the canonical event.
 
@@ -223,15 +223,15 @@ defines canonical temporal, identifier, digest, measurement, unit, vocabulary,
 JSON, nullability, tenancy, event, idempotency, evidence, and access-path
 semantics. [`specifications/database-migration.json`](specifications/database-migration.json)
 defines a tool-neutral PostgreSQL schema-migration capability contract, the
-selected Flyway Community 13.0.0 profile, four ownership boundaries, nine
-reconciliation dimensions, seven release gates, and a retained-test
+selected Flyway Community 13.0.0 profile, ownership boundaries,
+reconciliation dimensions, release gates, and a retained-test
 verification matrix. Flyway owns ordering, checksummed history, coordination,
 and status. Program SQL owns PostgreSQL domain semantics; vendor-supported
 lifecycle paths, cross-vendor reconciliation, and accountable release evidence
 retain their separate owners.
 
 [`receipts/database-open-receipts.json`](receipts/database-open-receipts.json)
-preserves eight future-observed proof obligations. The digest-bound
+preserves future-observed proof obligations. The digest-bound
 [`release/database-release-manifest.json`](release/database-release-manifest.json)
 joins those obligations to the contract artifacts and specification-by-example
 suite. Implementation 0.3.2 is pinned; migration-head, catalog, executable,
