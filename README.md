@@ -258,7 +258,9 @@ definitive inside its named selected future reality while retaining
 successor begins open and can advance later through environment-bound evidence
 and accountable human decisions.
 
-## Simulated closure of the four substantive receipt classes
+<a id="simulated-closure-of-the-four-substantive-receipt-classes"></a>
+
+## Simulated closure of receipt classes
 
 [`simulations/future-reality-closure-v0.3.json`](simulations/future-reality-closure-v0.3.json)
 is the advisory program design for a coherent 2028 future and fully specifies:
@@ -269,7 +271,7 @@ is the advisory program design for a coherent 2028 future and fully specifies:
   observability, support, and incident operation;
 - distinct Scientific, Quality, and Regulatory acceptance.
 
-All nine underlying receipt records point to one of these four class-level
+The underlying receipt records point to their class-level
 closures. Every record preserves both `closed_in_future_reality` for the
 simulated branch and `open` for its future observed branch.
 
@@ -280,7 +282,7 @@ Governance 2.1.0 projection.
 Its identity is `FUTURE-REALITY-LIMS-2028-001`, and its canonical
 JSON digest is
 `sha256:33bcc14da24309b7716728b3f0204008e8f7ebf58de75f9e40a5986b421f06b5`.
-It contains exactly four receipt families, declares `closed_in_simulation`,
+It contains the receipt families, declares `closed_in_simulation`,
 preserves the environment-observed branch as `separate_unasserted_state`, and
 grants zero production-authorization effect. The advisory design uses the
 distinct identity `FUTURE-REALITY-DESIGN-LIMS-2028-001`; one identity therefore
@@ -339,7 +341,7 @@ uv run --isolated --no-project --python 3.12 --managed-python \
   --source governance=../site-reading-governance
 ```
 
-The shown paths use the standard sibling layout. The four complete
+The shown paths use the standard sibling layout. The complete
 `ROLE=PATH` bindings can point to another checkout layout.
 
 The program validator uses the Python standard library and checks stable identifiers,
