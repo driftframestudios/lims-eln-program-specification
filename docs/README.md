@@ -8,7 +8,7 @@ more than one part of the constellation.
 
 | Starting question | First useful result | Entry route |
 | --- | --- | --- |
-| How do the two laboratory models differ? | A readable comparison with matching JSON | [Golden Specimen report](https://cometspectrum.io/reports/golden-specimen/comparison.html) and [comparison source](https://github.com/driftframestudios/lims-eln-comparative-evidence) |
+| How do the laboratory models differ? | A readable comparison with matching JSON | [Golden Specimen report](https://cometspectrum.io/reports/golden-specimen/comparison.html) and [comparison source](https://github.com/driftframestudios/lims-eln-comparative-evidence) |
 | What would a selected future workflow produce? | A repeatable scenario result and observation artifacts | [Simulation: run a scenario](https://github.com/driftframestudios/lims-eln-simulated-final-state#run-it) |
 | How does the application behave during use? | An interactive workbench with visible laboratory state | [Enterprise workbench guide](https://github.com/driftframestudios/lims-eln-enterprise-implementation/blob/develop/docs/README.md) |
 | How can insurance and administrative context be represented? | Typed records and a controlled comparison example | [Try the administrative contract kit](#try-the-administrative-contract-kit) |
@@ -18,6 +18,11 @@ For example, begin by reading one difference in the comparison report. Follow
 its source into Simulation to understand the selected future behavior, or into
 Enterprise to examine the application mechanism. Program defines the shared
 meanings; Governance makes the evidence and decision authority inspectable.
+
+The [workbench capability guide](WORKBENCH_CAPABILITIES.md) explains how to
+identify the active adapter, package compatibility, and current HTTP operations.
+The [execution and skill map](WORKBENCH_EXECUTION_MAP.md) connects the database,
+interface, study, comparison, and public-carrier work to their owning Issues.
 
 ## Prepare only the environment the task needs
 
@@ -51,7 +56,6 @@ adapter = load_administrative_adapter_contract_example()
 comparison = load_administrative_counterfactual_example()
 
 print("Contract family:", family.contract_set_version)
-print("Public record types:", len(family.public_objects))
 print("Adapter standing:", adapter.execution_standing)
 print("Example difference:", comparison.divergence_class)
 PY
@@ -61,14 +65,13 @@ The bundled example prints:
 
 ```text
 Contract family: 1.0.0
-Public record types: 9
 Adapter standing: design_only
 Example difference: administrative_only
 ```
 
-This exercise loads and validates three packaged resources as typed Python
+This exercise loads and validates packaged resources as typed Python
 objects. It establishes a usable representation and validation route. The
-adapter example describes six stages; `design_only` identifies the example's
+adapter example describes its stages; `design_only` identifies the example's
 execution standing. The counterfactual records an administrative difference
 while its scientific-input and result digests stay fixed. Those values are
 authored fixtures for examining the contract.
@@ -96,7 +99,7 @@ paired study across the constellation follows these implementation owners:
 
 | Facet | Available starting point | Next implementation owner |
 | --- | --- | --- |
-| Shared records and validation | Program models, two schema roots, three examples, and bounded admission | [Administrative family reference](EXTERNAL_ADMINISTRATIVE_CONTRACTS.md) |
+| Shared records and validation | Program models, schema roots, examples, and bounded admission | [Administrative family reference](EXTERNAL_ADMINISTRATIVE_CONTRACTS.md) |
 | Connected adapter stages | An adapter design contract and Enterprise's accepted package/resource handoff | [Enterprise #36](https://github.com/driftframestudios/lims-eln-enterprise-implementation/issues/36) |
 | Insurance classification and assignment | Explicit classification, uncertainty, policy, and review records | [Enterprise #37](https://github.com/driftframestudios/lims-eln-enterprise-implementation/issues/37) |
 | Replayable administrative scenarios | Program's authored contract examples | [Simulation #38](https://github.com/driftframestudios/lims-eln-simulated-final-state/issues/38) |
@@ -116,10 +119,10 @@ simulation, or a configured execution. A digest establishes content identity;
 the receiving repository's checks establish the behavior relevant to its task.
 
 Program's [current package coordinate](../release/contract-package-coordinate.json)
-and each consumer's dependency declaration have separate roles. Enterprise
-retains its accepted Program 0.4.0 handoff; this example uses the package in the
-current Program checkout. Coordinate updates travel through the consumer's
-reviewed adoption route.
+identifies the reviewed source for a new adoption. This example installs the
+checked-out Program source. To reproduce a consumer's proof, use the pin in
+that checkout's dependency declaration. The consumer verifies the replacement
+in its own adoption review.
 
 Continue with the [environment guide](RESEARCHER_ENVIRONMENTS.md),
 [schema catalog](../schemas/README.md), or [Program overview](../README.md).

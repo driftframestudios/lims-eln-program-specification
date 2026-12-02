@@ -1,0 +1,79 @@
+{
+  "candidate_specification_version": "0.4.0",
+  "standing": "review_candidate",
+  "accepted_baseline": {
+    "program_release": {
+      "tag": "spec-v0.3.1",
+      "tag_object": "964306c9a8cb8c613d0d42828bd87601cf462347",
+      "commit": "e147347ec64edcf46898a3c68652c38c6ccdc9bc",
+      "tree": "d64a55a7f6c842c3f7d38790bc296f53fc9301bf",
+      "archive_sha256": "sha256:6900c3b245a042929193946e4527564eaa727c17b10e49b9453fadeccf1e733f"
+    },
+    "lock_path": "constellation.lock.json",
+    "lock_sha256": "sha256:7d278b99730e09a3ccef9b5437920cc6db094abacc0fb0fbc3c131d845ae89d7"
+  },
+  "reviewed_program_package": {
+    "version": "0.7.1",
+    "coordinate_path": "release/contract-package-coordinate.json",
+    "source_commit": "12f38f2b9bd027010c15261b1bd809388b511d1e"
+  },
+  "sibling_review_inputs": {
+    "governance": {
+      "repository": "driftframestudios/site-reading-governance",
+      "review_commit": "52957be413f7851604623f25ff3495973d5c709f",
+      "tree": "57b6fe9ef9d1817f85a85ad006eb54bb762a1a51",
+      "archive_sha256": "sha256:e7e8492a45b6f0481b2fdfb1265b1b8e6e9744646e5ea285ae5e0a90da74de59"
+    },
+    "simulation": {
+      "repository": "driftframestudios/lims-eln-simulated-final-state",
+      "review_commit": "66880d99b9e1f31762ff6b97c55cd5f00cd117eb",
+      "tree": "83ae1329f1fdc6bea33912fba90ee5eee472d6ff",
+      "archive_sha256": "sha256:930109489e3fcaf4e1f18fd543408a0ca2e8106ef8fda5a7485622a7fe9919e9"
+    },
+    "implementation": {
+      "repository": "driftframestudios/lims-eln-enterprise-implementation",
+      "review_commit": "f42be04cf03f55616cecfafd7501fff5552265f7",
+      "tree": "d95b19aa3d0d6d3af6c8f81864e775ed12c237d8",
+      "archive_sha256": "sha256:d97346cb26f1c565d82f2892dd4f19098b060d2bc7d8bfc3cccf31bc2bb62046"
+    },
+    "comparison": {
+      "repository": "driftframestudios/lims-eln-comparative-evidence",
+      "review_commit": "c51cb458e6b5eda19ce184d9e4d02a3b99519960",
+      "tree": "c95e55878f5f1cadf8c1f9e2d9bad742d23d95a0",
+      "archive_sha256": "sha256:751831209c97036a56c36e52f1aac68f20132d2252536aed2f161ea43c8b92e1"
+    }
+  },
+  "accepted_successor_inputs": {
+    "governance_schema_edition": {
+      "tag": "governance-v2.2.0",
+      "tag_object": "6acdf4c7e7c200972ee3d7b257f5bc828bde753b",
+      "commit": "c8d7150b8c4e6277bc504a7c69289cb5b949b0ee",
+      "tree": "451c2e67fa15958ea537dc367fe196467c1e60e5",
+      "archive_sha256": "sha256:2da503b695252fde152f2f7765776e4c784b9afeec463dae592a7a6012126a58",
+      "observation_carrier_commit": "53e3448d52b8ea6b50b27d54a73b916ee842d93b"
+    },
+    "comparison_return": {
+      "tag": "comparison-v0.3.2",
+      "tag_object": "ccc4b206d9071933516863ee0eb3f5b091fc76b0",
+      "commit": "0289ff835c790693a769347e69da0abdcfaa47de",
+      "tree": "60c85e4206e2d487dac83d521401816dec0f34ae",
+      "archive_sha256": "sha256:5c1697f98655ce1979fcc6f4a85b719e0c44afde8a3004037d19dd1416d0720e",
+      "observation_carrier": {
+        "commit": "2cca88982444ebc8280f9eb2891d97bf25dbeb95",
+        "receipt_path": "receipts/promotion-observation-v0.3.2.json",
+        "receipt_file_sha256": "sha256:acccb507f0675cdc079aa56bc12299bd4ce533344cb150e42dba1c991c024fd4"
+      },
+      "publication_carrier": {
+        "coordinate_status": "published",
+        "record_carrier_commit": "c854a6f58c587a0b099efa24d2b745b2bd7187df",
+        "source_revision": "2cca88982444ebc8280f9eb2891d97bf25dbeb95",
+        "docs_revision": "6ccc087875b439eb70304771f534434acae3f01c",
+        "projection_manifest_path": "projection-manifest.json",
+        "projection_manifest_sha256": "sha256:38d01a78be6804d04bc4f24c412777b8cb08fe2c65372e278480c106b4bcbeea",
+        "canonical_origin": "https://cometspectrum.io/"
+      },
+      "canonical_closure_digest": "sha256:33bcc14da24309b7716728b3f0204008e8f7ebf58de75f9e40a5986b421f06b5",
+      "golden_specimen_report_digest": "sha256:a2f92ae4acb9fb7d835d0a9b126bb1932ae69b06b094303180dd9fea7217b77c"
+    }
+  }
+}

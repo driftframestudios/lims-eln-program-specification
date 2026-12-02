@@ -10,22 +10,6 @@ projection. Use the root [`README`](../README.md) for Program intent and the
 [`schema index`](../schemas/README.md) for contract retrieval. Generated Pages
 remain a delivery view of those sources.
 
-## Source and state
-
-| Input | Contribution to the projection |
-| --- | --- |
-| [`program-content.json`](program-content.json) | Visitor-facing route names, explanations, public links, and verification copy |
-| [`release/repository-role.json`](../release/repository-role.json) | Repository role, living release state, contract bindings, and promotion controls |
-| [`STATUS.yaml`](../STATUS.yaml) | Compact release and evidence status |
-| [`constellation.json`](../constellation.json) | Five repository roles and source locations |
-| [`.agents/skills/`](../.agents/skills/) | Source for the selected public-ready skill catalog |
-| Exact clean Git `HEAD` | Source revision recorded in the projection manifest |
-
-The signed `spec-v0.3.1` tag exists. The current source projection continues to
-describe the living `candidate_pending_promotion` carriers until the hosted
-sibling proof and post-tag observation settle. This keeps the tag observation,
-living release state, and published source revision legible as distinct facts.
-
 ## Build and verify
 
 The standard-library builder creates a local candidate outside the worktree:
@@ -37,7 +21,7 @@ uv run --isolated --no-project --python 3.12 --managed-python \
   -- python scripts/validate_projection.py ../program-pages-build
 ```
 
-The aggregate creates two isolated builds, compares their complete byte
+The aggregate rebuilds in isolation, compares the complete byte
 inventories, validates each projection, and applies the repository secret-shape
 scanner to the generated text:
 
@@ -68,6 +52,23 @@ replacing the builder-owned branch. The source commit, projection commit, Pages
 configuration, DNS, HTTPS response, and later release observation remain
 separate coordinates with their own recovery paths.
 
+## Source and state
+
+| Input | Contribution to the projection |
+| --- | --- |
+| [`program-content.json`](program-content.json) | Visitor-facing route names, explanations, public links, and verification copy |
+| [`release/repository-role.json`](../release/repository-role.json) | Repository role, living release state, contract bindings, and promotion controls |
+| [`STATUS.yaml`](../STATUS.yaml) | Compact release and evidence status |
+| [`constellation.json`](../constellation.json) | Repository roles and source locations |
+| [`.agents/skills/`](../.agents/skills/) | Source for the selected public-ready skill catalog |
+| Exact clean Git `HEAD` | Source revision recorded in the projection manifest |
+
+For a published build, use its projection manifest to find the exact source
+revision. The [release observation](../receipts/promotion-observation-spec-v0.3.1.json)
+records evidence for the signed Program subject. The
+[successor review](../release/constellation-candidate.lock.json) records the
+proposed sibling inputs separately from that observation and the published
+build.
 ## Skill projection
 
 The generated catalog currently selects repository skills whose `SKILL.md`
