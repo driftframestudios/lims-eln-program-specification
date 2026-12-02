@@ -20,27 +20,27 @@
   "sibling_review_inputs": {
     "governance": {
       "repository": "driftframestudios/site-reading-governance",
-      "review_commit": "06df5bc2580b4d14d2ce4d8021478cc57afb3855",
-      "tree": "847b84beb04931627614bc090ed2e7b059a617d7",
-      "archive_sha256": "sha256:232414b6c600301dd85c833eee2f536e0826536eb261246496891e2e28e1ec1f"
+      "review_commit": "52957be413f7851604623f25ff3495973d5c709f",
+      "tree": "57b6fe9ef9d1817f85a85ad006eb54bb762a1a51",
+      "archive_sha256": "sha256:e7e8492a45b6f0481b2fdfb1265b1b8e6e9744646e5ea285ae5e0a90da74de59"
     },
     "simulation": {
       "repository": "driftframestudios/lims-eln-simulated-final-state",
-      "review_commit": "3db22a68116d2a114e8ee5f3f0ef1ffa00007acc",
-      "tree": "26d0fdce70028531a7ebb133cb7b30943f6af574",
-      "archive_sha256": "sha256:d2b4b85f97fd1d89b5e16ec02152241113122111f5b2fe03106b4003a6fab6d0"
+      "review_commit": "16d08b1d35aea31e1983559ad2ba424273126262",
+      "tree": "0adaf2cd50d00380b6ca7a3b9e6713f521b84639",
+      "archive_sha256": "sha256:fdc9459e38ac870cab9377979a148c4ef81e1268aa24613d30683b6e36f51656"
     },
     "implementation": {
       "repository": "driftframestudios/lims-eln-enterprise-implementation",
-      "review_commit": "f7d2c813718772af5ead761499cb333fb6ee0e35",
-      "tree": "2778a5abf0ccd5b60c903945c57cd6e425bfc445",
-      "archive_sha256": "sha256:120eba31d97aa2f5e72c27bb7a16d0c50fbbab904d0ca7f9f709dba3866f323e"
+      "review_commit": "f42be04cf03f55616cecfafd7501fff5552265f7",
+      "tree": "d95b19aa3d0d6d3af6c8f81864e775ed12c237d8",
+      "archive_sha256": "sha256:d97346cb26f1c565d82f2892dd4f19098b060d2bc7d8bfc3cccf31bc2bb62046"
     },
     "comparison": {
       "repository": "driftframestudios/lims-eln-comparative-evidence",
-      "review_commit": "bcb5cc17d33300d2f9a86053f520bde229d18eb9",
-      "tree": "01432e999eb2c275b7ad791e0678a3f732fd49be",
-      "archive_sha256": "sha256:bb7e96319e6358b8e420ba210b8c4b29d76150804012b2283bfadeda0b53c705"
+      "review_commit": "c51cb458e6b5eda19ce184d9e4d02a3b99519960",
+      "tree": "c95e55878f5f1cadf8c1f9e2d9bad742d23d95a0",
+      "archive_sha256": "sha256:751831209c97036a56c36e52f1aac68f20132d2252536aed2f161ea43c8b92e1"
     }
   },
   "accepted_successor_inputs": {

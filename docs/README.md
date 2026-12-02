@@ -119,10 +119,10 @@ simulation, or a configured execution. A digest establishes content identity;
 the receiving repository's checks establish the behavior relevant to its task.
 
 Program's [current package coordinate](../release/contract-package-coordinate.json)
-and each consumer's dependency declaration have separate roles. Enterprise's
-reviewed `contracts` profile consumes Program `0.6.1`; this example uses the
-package in the current Program checkout. Coordinate updates travel through the consumer's
-reviewed adoption route.
+identifies the reviewed source for a new adoption. This example installs the
+checked-out Program source. To reproduce a consumer's proof, use the pin in
+that checkout's dependency declaration. The consumer verifies the replacement
+in its own adoption review.
 
 Continue with the [environment guide](RESEARCHER_ENVIRONMENTS.md),
 [schema catalog](../schemas/README.md), or [Program overview](../README.md).

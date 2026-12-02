@@ -63,12 +63,12 @@ separate coordinates with their own recovery paths.
 | [`.agents/skills/`](../.agents/skills/) | Source for the selected public-ready skill catalog |
 | Exact clean Git `HEAD` | Source revision recorded in the projection manifest |
 
-The signed `spec-v0.3.1` tag exists. The current source projection continues to
-describe the living `candidate_pending_promotion` carriers until the hosted
-sibling proof and post-tag observation settle. This keeps the tag observation,
-living release state, and published source revision legible as distinct facts.
-
-
+For a published build, use its projection manifest to find the exact source
+revision. The [release observation](../receipts/promotion-observation-spec-v0.3.1.json)
+records evidence for the signed Program subject. The
+[successor review](../release/constellation-candidate.lock.json) records the
+proposed sibling inputs separately from that observation and the published
+build.
 ## Skill projection
 
 The generated catalog currently selects repository skills whose `SKILL.md`

@@ -28,8 +28,9 @@ Its [choose/launch/inspect/recover/stop guide](../docs/DATABASE_LIFECYCLE.md)
 routes to database profiles, failure/unresolved examples, and the field
 owner map. The [packaged admission API](../src/lims_eln_contracts/database_lifecycle.py)
 owns source/schema/version and semantic transitions beside the closed structural
-schema. Package `0.7.0` carries authored schema mirrors separately
-from generated schemas; capability v1 retains its reviewed bytes.
+schema. The [reviewed package coordinate](../release/contract-package-coordinate.json)
+identifies the source that carries the authored schema copies. Capability v1
+retains its reviewed bytes.
 
 ## Release and promotion records
 
@@ -38,9 +39,8 @@ from generated schemas; capability v1 retains its reviewed bytes.
 | [`program-release-observation.v1.schema.json`](program-release-observation.v1.schema.json) | `https://schemas.driftframestudios.org/lims-eln-program-specification/v0.3.1/program-release-observation.v1.schema.json` | [`scripts/verify_program_release_observation.py`](../scripts/verify_program_release_observation.py) validates the pending and observed lifecycle shapes |
 | [`promotion-receipt.schema.json`](promotion-receipt.schema.json) | `https://schemas.driftframestudios.org/lims-eln-program-specification/v0.3.1/promotion-receipt.schema.json` | [`scripts/validate_program.py`](../scripts/validate_program.py) validates promotion state with the complete release carriers |
 
-The release observation can name a signed tag while its living post-tag
-observation remains pending. A released Program coordinate is established only
-when the complete promotion carriers and their verification agree.
+The signed tag identifies the release source. The promotion carriers and
+their verification establish the evidence recorded for that source.
 
 ## Shared package projections
 
@@ -107,8 +107,9 @@ check.
 ## Installed lifecycle companions
 
 The [lifecycle guide](../docs/DATABASE_LIFECYCLE.md) names the source-owned
-lifecycle 1.0.0 and capability v1 schemas. Package 0.7.0 carries byte-identical
-copies under `resources/authored-schemas/`; `AUTHORED_SCHEMA_RESOURCE_NAMES`
-keeps this authored inventory distinct from generated model schemas. The
+lifecycle 1.0.0 and capability v1 schemas. The package carries byte-identical
+copies under `resources/authored-schemas/`. Use the
+[package coordinate](../release/contract-package-coordinate.json) for the
+reviewed source and `AUTHORED_SCHEMA_RESOURCE_NAMES` for its authored inventory. The
 `lifecycle` extra supplies the semantic admission API used by independently
 authored Enterprise and Governance receiving tests.

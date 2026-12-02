@@ -99,13 +99,14 @@ resources from the installed package.
 
 ### Lifecycle receiving profile
 
-Use a separate environment for the Program `0.7.0` lifecycle receiver. The
-[current package coordinate](../release/contract-package-coordinate.json)
-binds its exact source and scoped digest. The accepted
+Use a separate environment to reproduce the reviewed Program `0.7.0`
+lifecycle handoff. The accepted
 [Enterprise profile](https://github.com/driftframestudios/lims-eln-enterprise-implementation/blob/bd217270425d80705a602ac7985db6c7d338d6eb/requirements-lifecycle.txt)
 and [Governance profile](https://github.com/driftframestudios/site-reading-governance/blob/23fd0db0374e15660931142a094370a72680625d/requirements-lifecycle.txt)
-select that same source with the `lifecycle` extra. From an authorized working
-directory, check installed API and authored-resource availability:
+select that source with the `lifecycle` extra. For a new adoption, start with
+the [reviewed Program package coordinate](../release/contract-package-coordinate.json)
+and run the receiver's own adoption checks. The command below reproduces the
+earlier handoff from an authorized working directory:
 
 ~~~sh
 uv run --isolated --no-project --python 3.12 --managed-python \

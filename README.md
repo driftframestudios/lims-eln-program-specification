@@ -20,8 +20,8 @@ the current question:
 - **Use the application:** follow the [constellation starting guide](docs/README.md) to Enterprise's workbench, Simulation, and the evidence routes.
 
 Program supplies the shared meanings, schemas, and acceptance criteria. Its
-insurance and administrative layer is usable today as typed records, validation,
-and authored examples. Runtime classification and connected scenario execution
+insurance and administrative layer provides typed records, validation, and
+authored examples. Runtime classification and connected scenario execution
 have their own [implementation owners](docs/README.md#build-an-insurance-question-in-layers).
 
 Choose a result first; the release coordinates and detailed proof routes below
@@ -62,25 +62,18 @@ sibling route are in [Validation](#validation).
 
 ## Current state
 
-The signed annotated tag `spec-v0.3.1` exists and resolves to the reviewed
-release subject. Current `main` also carries later release-line diagnostics and
-Pages repairs. The living release carriers intentionally remain in
-`candidate_pending_promotion`: the sibling hosted proof and the post-tag
-release observation have not yet settled. In this repository, a present tag and
-a completed release observation are distinct facts.
+Start with the coordinate that matches the question:
 
-[`release/repository-role.json`](release/repository-role.json) and
-[`STATUS.yaml`](STATUS.yaml) provide the compact living state.
-[`receipts/promotion-observation-spec-v0.3.1.json`](receipts/promotion-observation-spec-v0.3.1.json)
-names the open post-tag observation. [`coordination-horizon.json`](coordination-horizon.json)
-records current work, and [`first-receipt.json`](first-receipt.json) supplies the
-smallest machine-readable re-entry route.
+| Question | Source |
+| --- | --- |
+| Which sibling releases did Program 0.3.1 use? | The signed `spec-v0.3.1` subject and its [constellation lock](constellation.lock.json) bind the accepted sources and their schema editions. |
+| What sources does the successor review cover? | The [candidate lock](release/constellation-candidate.lock.json) records the exact sibling review commits, trees, and archives. It separately identifies the accepted Governance edition and Comparison return selected as inputs. |
+| Where do I see release evidence or resume work? | The [repository role](release/repository-role.json) and [release observation](receipts/promotion-observation-spec-v0.3.1.json) distinguish release standing from evidence. The [First Receipt](first-receipt.json) and [Coordination Horizon](coordination-horizon.json) identify the next action. |
 
-The 0.3.1 constellation consumes accepted Governance 2.1.0, Implementation
-0.3.2, Simulation 2028 selected-future, and Comparison 0.3.1 release subjects.
-[`constellation.lock.json`](constellation.lock.json) binds their tag objects,
-commits, Git trees, reproducible archives, and decision-changing semantic
-relations. Governance 2.1.0 remains the current schema authority.
+The [promotion review](https://github.com/driftframestudios/lims-eln-program-specification/pull/84)
+connects the proposed cut to its sibling reviews. Verify installed dependencies
+through the [package coordinate](release/contract-package-coordinate.json) and
+the receiving repository's pin.
 
 ## Evidence and authority boundary
 

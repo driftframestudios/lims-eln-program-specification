@@ -19,9 +19,10 @@ It is the package 0.5.0 entry for administrative-context experiments.
 The [administrative example](../../docs/README.md#try-the-administrative-contract-kit)
 loads typed resources from the current checkout in an isolated Python
 environment. The [current package coordinate](../../release/contract-package-coordinate.json)
-identifies the reviewed source. Enterprise's current `contracts` profile pins
-[Program 0.6.1](https://github.com/driftframestudios/lims-eln-enterprise-implementation/blob/develop/release/external-contract-coordinates.json).
-The 0.4.0 installation below preserves an earlier reviewed handoff.
+identifies the reviewed source for adoption. For an Enterprise reproduction,
+use the Program pin recorded in
+[Enterprise's external contract coordinates](https://github.com/driftframestudios/lims-eln-enterprise-implementation/blob/develop/release/external-contract-coordinates.json)
+with the Enterprise checkout you are verifying.
 
 ## What the package carries
 
@@ -37,8 +38,6 @@ The 0.4.0 installation below preserves an earlier reviewed handoff.
 The package distribution is `lims-eln-program-specification`; its import name is
 `lims_eln_contracts`. The machine coordinate declares the current package version;
 the shared contract version exposed by the package is `1.0.0`.
-The reviewed `0.4.0` installed source below preserves an earlier Enterprise
-consumer handoff. Each receiver selects and verifies its own accepted coordinate.
 This source-local adoption guide is outside the built distribution and the
 package source digest; the machine coordinate names that narrow exclusion so
 documentation can improve without changing accepted runtime bytes.
@@ -150,9 +149,10 @@ separate from tagged publication.
 
 ## Receive the database lifecycle companion
 
-Package 0.7.0 adds `lims_eln_contracts.database_lifecycle`. Install the `lifecycle`
-extra in the receiver's dedicated proof environment and select the exact commit
-from the [package coordinate](../../release/contract-package-coordinate.json).
+The `lifecycle` extra exposes `lims_eln_contracts.database_lifecycle`. Use the
+[package coordinate](../../release/contract-package-coordinate.json) to evaluate
+a new adoption. To reproduce a receiver's proof, install the commit declared
+by that receiver in its dedicated environment.
 The [migration guide](../../docs/migrations/0.6.1-to-contract-package-0.7.0.md)
 explains schema identity, provenance, independent expectations and recovery.
 `AUTHORED_SCHEMA_RESOURCE_NAMES` and `authored_schema_bytes(name)` expose the
