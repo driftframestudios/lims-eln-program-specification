@@ -50,8 +50,8 @@ profile, its dependency owner, first result, fitting checks, and recovery.
 The
 [`external-benchmark-reception`](../skills/external-benchmark-reception/SKILL.md)
 skill owns the reusable decision about how an external subject can enter the
-constellation. The first runbook invokes that decision within a Program-owned
-procedure. `source-authority-mapping` and
+constellation. The external benchmark intake runbook invokes that decision
+within a Program-owned procedure. `source-authority-mapping` and
 `constellation-coherence-reconciliation` continue to own cross-repository
 meaning and coordinated release settlement.
 
