@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Expose declared control and comparison eligibility for administrative
+  studies, and add workbench capability and database lifecycle contracts.
+- Record the reviewed contract package 0.7.1 coordinate and its invocation-local
+  admission digest reuse. Existing consumers select their own adoption cut.
+- Lead readers to package adoption, the contract reference, and the Pages
+  route. Give PR reviewers guidance on which validation results to report.
+
 - Added executable qualification for shared Vale feedback and an optional
   Markdown profile for reviewing inventory claims and laboratory wording. Each
   suggestion returns to the author or scientific reviewer for interpretation.
