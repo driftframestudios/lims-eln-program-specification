@@ -10,7 +10,7 @@ named source cannot establish.
 
 | Skill | Use it when | Standing |
 | --- | --- | --- |
-| [`repository-reentry`](repository-reentry/SKILL.md) | Branch, release, constellation, coordination, and public-projection records need one current starting point | Public-possible; exercised across the five-repository orientation workbench |
+| [`repository-reentry`](repository-reentry/SKILL.md) | Branch, release, constellation, coordination, and public-projection records need one current starting point | Public-possible; exercised across the constellation orientation workbench |
 | [`source-authority-mapping`](source-authority-mapping/SKILL.md) | A claim, contract, artifact, or release coordinate crosses repository roles | Public-ready; selected for Program Pages |
 | [`constellation-coherence-reconciliation`](constellation-coherence-reconciliation/SKILL.md) | A coordinated release must align exact source subjects, copied meaning, and schema-era bindings | Public-ready; selected for Program Pages |
 | [`uv-backed-python-execution`](uv-backed-python-execution/SKILL.md) | A Program check needs Python 3.12 or 3.13 without changing the host Python installation | Public-ready; selected for Program Pages |
@@ -41,7 +41,7 @@ without a reusable workflow.
 Each `SKILL.md` uses the portable Agent Skills envelope: `name` and
 `description` remain at the top level, while Program maturity, version, and
 lineage fields live in `metadata`. Repository validation checks the complete
-seven-skill inventory, required sections, declared standing, and exact upstream
+skill inventory, required sections, declared standing, and exact upstream
 lineage for derivative skills.
 
 The public catalog is a generated projection of selected source files. The

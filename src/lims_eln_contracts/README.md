@@ -6,6 +6,10 @@ directory when adopting or revising wire meaning. The Program repository owns
 the contract; each consumer continues to own authentication, authorization,
 domain behavior, persistence, observed evidence, and accountable decisions.
 
+The [package coordinate](../../release/contract-package-coordinate.json) names
+the reviewed integration source. Each consumer selects and verifies its own
+adoption; the installation route below preserves the accepted handoff.
+
 ## Try the package first
 
 The [synthetic study example](../../docs/ADMINISTRATIVE_STUDIES.md) preserves
@@ -15,9 +19,9 @@ It is the package 0.5.0 entry for administrative-context experiments.
 The [administrative example](../../docs/README.md#try-the-administrative-contract-kit)
 loads typed resources from the current checkout in an isolated Python
 environment. The [current package coordinate](../../release/contract-package-coordinate.json)
-identifies the reviewed source. The 0.4.0 installation below preserves
-Enterprise's accepted consumer handoff; later package adoption belongs to that
-consumer's review route.
+identifies the reviewed source. Enterprise's current `contracts` profile pins
+[Program 0.6.1](https://github.com/driftframestudios/lims-eln-enterprise-implementation/blob/develop/release/external-contract-coordinates.json).
+The 0.4.0 installation below preserves an earlier reviewed handoff.
 
 ## What the package carries
 
@@ -26,14 +30,14 @@ consumer's review route.
 - evidence-mode and assurance-stage vocabulary;
 - comparative observation envelopes;
 - the executable Golden Specimen scenario;
-- implementation- and simulation-shaped example observations; and
+- implementation- and simulation-shaped example observations;
 - generated JSON Schema projections for non-Python consumers; and
-- the optional database lifecycle admission API with two exact authored schemas.
+- the optional database lifecycle admission API with exact authored schemas.
 
 The package distribution is `lims-eln-program-specification`; its import name is
 `lims_eln_contracts`. The machine coordinate declares the current package version;
 the shared contract version exposed by the package is `1.0.0`.
-The reviewed `0.4.0` installed source below preserves Enterprise's accepted
+The reviewed `0.4.0` installed source below preserves an earlier Enterprise
 consumer handoff. Each receiver selects and verifies its own accepted coordinate.
 This source-local adoption guide is outside the built distribution and the
 package source digest; the machine coordinate names that narrow exclusion so
@@ -55,65 +59,17 @@ These checks establish typed resource loading, semantic invariants, and equality
 between generated schemas and committed projections. They do not establish a
 consumer's configured runtime behavior or production acceptance.
 
-## Adopt the reviewed package source
+<a id="adopt-the-reviewed-package-source"></a>
+<a id="review-the-earlier-040-package-handoff"></a>
+<a id="verify-a-receiving-installation"></a>
+<a id="verify-the-earlier-040-installation"></a>
 
-[The accepted `0.4.0` binding](https://github.com/driftframestudios/lims-eln-program-specification/blob/a307f422596e5098ac5efca29968212b5e24da0b/release/contract-package-coordinate.json)
-owns the reviewed commit, scoped digest, transport, authentication posture,
-and consumer-conformance checks for the installation below.
-[The current package coordinate](../../release/contract-package-coordinate.json)
-tracks the successor's own version and review standing. Adopt that successor
-through its exact reviewed source and the receiving repository's checks.
-The retained reviewed `0.4.0` source coordinate is:
+## Earlier package handoff
 
-```text
-d8f41d0ce98a75120c99f0a23d00796ae8a8b913
-```
-
-An authenticated PEP 508 installation uses that full commit:
-
-```sh
-python3 -m pip install \
-  "lims-eln-program-specification @ git+https://github.com/driftframestudios/lims-eln-program-specification.git@d8f41d0ce98a75120c99f0a23d00796ae8a8b913"
-```
-
-HTTPS is the canonical private-distribution transport. Git obtains credentials
-from a configured credential helper or short-lived GitHub App token; committed
-requirement text stays free of credentials. A team that already manages deploy
-keys and host verification can use SSH to resolve the same full commit.
-
-For active work in this repository:
-
-```sh
-python3 -m pip install -e .
-```
-
-For a sibling checkout during local development:
-
-```sh
-python3 -m pip install -e ../lims-eln-program-specification
-```
-
-The editable route is convenient for development. Release conformance uses a
-reviewed immutable commit and the scoped package digest.
-
-## Verify a receiving installation
-
-A receiving repository checks the installed distribution's PEP 610
-`direct_url.json` and confirms:
-
-- `vcs_info.commit_id` equals the reviewed full commit;
-- distribution and import versions are `0.4.0` for that reviewed source;
-- the package reports contract version `1.0.0`;
-- the scoped package-source digest matches the reviewed binding;
-- the operation catalog and Golden Specimen scenario load;
-- both shaped example observations load;
-- the canonical administrative bundle and its three examples load; and
-- every schema named by `SCHEMA_RESOURCE_NAMES` loads as a JSON object.
-
-The reviewed coordinate may move to a later commit at the same package version
-only when its scoped package digest is identical. A package-content change
-advances both version and digest, and each consumer adopts either replacement
-through review.
+The [historical handoff guide](../../docs/PACKAGE-HANDOFF-HISTORY.md) preserves
+the reviewed 0.4.0 installation and receiving checks. Use the
+[current package coordinate](../../release/contract-package-coordinate.json)
+and the receiving repository's checks for a later adoption.
 
 ## Load released resources
 
@@ -137,7 +93,7 @@ version is `1.0.0`, and its comparison rule is `exact-version`. A comparator
 verifies identity, version, and rule before comparing canonical projection
 bytes.
 
-The two shipped example observations retain distinct evidence modes and local
+The shipped example observations retain distinct evidence modes and local
 provenance while sharing one decision-relevant projection. Their shared
 projection digest is
 `sha256:cead042eaf3ca8f72b9c30c41d9acb0bd9255027448f3b28e3451305bed1aef1`.
@@ -173,7 +129,7 @@ release schemas and the complete generated package inventory.
 
 [The family reference](../../docs/EXTERNAL_ADMINISTRATIVE_CONTRACTS.md) owns
 source-neutral adapter, classification, policy, population, review, and
-provenance meaning. Its canonical bundle produces three byte-checked examples.
+provenance meaning. Its canonical bundle produces byte-checked examples.
 Run `python scripts/generate_administrative_examples.py --check` in the prepared
 environment after a related source change.
 

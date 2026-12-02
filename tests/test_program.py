@@ -1859,7 +1859,9 @@ raise SystemExit(0 if document.get('schema_release') == '2.0.1' else 1)
         )
         MODULE.validate_contract_package_coordinate(coordinate)
         self.assertEqual("reviewed_source_available", coordinate["publication_state"])
-        self.assertEqual("ea0140036a3392557eed78124cdf9e3831bff999", coordinate["source_commit"])
+        self.assertEqual(
+            "12f38f2b9bd027010c15261b1bd809388b511d1e", coordinate["source_commit"]
+        )
         self.assertEqual("required", coordinate["consumer_conformance"]["state"])
 
         pending = deepcopy(coordinate)

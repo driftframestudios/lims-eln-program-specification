@@ -25,11 +25,11 @@ the packaged administrative resource inventory unchanged.
 [`database-lifecycle-profile.v1.schema.json`](database-lifecycle-profile.v1.schema.json)
 has identity `urn:driftframe:lims-eln:database-lifecycle-profile:1.0.0`.
 Its [choose/launch/inspect/recover/stop guide](../docs/DATABASE_LIFECYCLE.md)
-routes to three database profiles, failure/unresolved examples, and the field
+routes to database profiles, failure/unresolved examples, and the field
 owner map. The [packaged admission API](../src/lims_eln_contracts/database_lifecycle.py)
 owns source/schema/version and semantic transitions beside the closed structural
-schema. Package `0.7.0` carries two exact authored schema mirrors separately
-from its twelve generated schemas; capability v1 retains its reviewed bytes.
+schema. Package `0.7.0` carries authored schema mirrors separately
+from generated schemas; capability v1 retains its reviewed bytes.
 
 ## Release and promotion records
 

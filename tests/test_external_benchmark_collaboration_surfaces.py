@@ -171,6 +171,17 @@ class ExternalBenchmarkCollaborationSurfaceTests(unittest.TestCase):
 
     def test_dataset_metadata_route_is_artifact_class_aware(self) -> None:
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        reference = (ROOT / "CONTRACT-REFERENCE.md").read_text(encoding="utf-8")
+        heading = "\n#### Artifact classes and dataset metadata\n"
+        _, readme_anchor, readme_after_anchor = readme.partition(heading)
+        self.assertTrue(readme_anchor, "README preserves the dataset metadata heading")
+        self.assertIn(
+            "](CONTRACT-REFERENCE.md#artifact-classes-and-dataset-metadata)",
+            readme_after_anchor.split("\n### ", 1)[0],
+        )
+        _, reference_anchor, reference_after_anchor = reference.partition(heading)
+        self.assertTrue(reference_anchor, "The contract reference contains the linked heading")
+        metadata = reference_after_anchor.split("\n### ", 1)[0]
         for artifact_class in (
             "Canonical state",
             "Synthetic fixtures",
@@ -179,11 +190,11 @@ class ExternalBenchmarkCollaborationSurfaceTests(unittest.TestCase):
             "Generated manifests and projections",
         ):
             with self.subTest(artifact_class=artifact_class):
-                self.assertIn(artifact_class, readme)
-        self.assertIn("MLCommons Croissant 1.1", readme)
-        self.assertIn("package-local dataset card", readme)
-        self.assertIn("lims-eln-simulated-final-state/issues/38", readme)
-        self.assertIn("lims-eln-comparative-evidence/issues/41", readme)
+                self.assertIn(f"| {artifact_class} |", metadata)
+        self.assertIn("MLCommons Croissant 1.1", metadata)
+        self.assertIn("package-local dataset card", metadata)
+        self.assertIn("lims-eln-simulated-final-state/issues/38", metadata)
+        self.assertIn("lims-eln-comparative-evidence/issues/41", metadata)
 
     def test_contract_evolution_exercise_keeps_adapter_and_claims_distinct(
         self,
