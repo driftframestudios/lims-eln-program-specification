@@ -26,9 +26,9 @@
     },
     "simulation": {
       "repository": "driftframestudios/lims-eln-simulated-final-state",
-      "review_commit": "16d08b1d35aea31e1983559ad2ba424273126262",
-      "tree": "0adaf2cd50d00380b6ca7a3b9e6713f521b84639",
-      "archive_sha256": "sha256:fdc9459e38ac870cab9377979a148c4ef81e1268aa24613d30683b6e36f51656"
+      "review_commit": "66880d99b9e1f31762ff6b97c55cd5f00cd117eb",
+      "tree": "83ae1329f1fdc6bea33912fba90ee5eee472d6ff",
+      "archive_sha256": "sha256:930109489e3fcaf4e1f18fd543408a0ca2e8106ef8fda5a7485622a7fe9919e9"
     },
     "implementation": {
       "repository": "driftframestudios/lims-eln-enterprise-implementation",
